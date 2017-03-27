@@ -18,5 +18,4 @@ Later development may included additional classes like "Protocol-Specified Activ
 File | Description
 -----|-------------
 study.ttl | A generic study schema, not associated with any particular protocol.
-
 cdiscpilot01-protocol.ttl | Protocol-specific activities for the pilot study

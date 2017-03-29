@@ -18,7 +18,6 @@ Later development may include the addition of classes like "Protocol-Specified A
 File | Description
 -----|-------------
 code.ttl | defined terms 
-
 cdiscpilot01-protocol.ttl | protocol-specific activities for the pilot study
 cdiscpilot01local.ttl  | data file containing clinical study results for a subset of patients.
 sdtm.ttl | simple SDTM ontology for generating the SDTM domains in the prototype (currently DM DMSUPP and VS data)

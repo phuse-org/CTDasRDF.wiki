@@ -17,9 +17,10 @@ Later development may include the addition of classes like "Protocol-Specified A
 
 File | Description
 -----|-------------
-code.ttl | defined terms 
 cdiscpilot01-protocol.ttl | protocol-specific activities for the pilot study
 cdiscpilot01local.ttl  | data file containing clinical study results for a subset of patients.
+code.ttl | defined terms 
+custom-terminology.ttl | a miscellany of terminology concepts that are not defined elsewhere. Contains extensible codes for extensible code lists. E.g.: An unapproved drug is not defined in WHO Drug (no whodd:Product code) so a custom code is created in this file under the custom:Product class and then linked to the protocol file.
 sdtm.ttl | simple SDTM ontology for generating the SDTM domains in the prototype (currently DM DMSUPP and VS data)
 study.ttl | generic study schema, not associated with any particular protocol.
 sdtm-cdisc01.ttl  | Links cdiscpilot01local.ttl with study.ttl for round-tripping the data back to the SDTM standard.

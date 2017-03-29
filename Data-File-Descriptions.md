@@ -16,7 +16,7 @@ Initial domains for conversion:
 
 File | Description
 -----|-------------
-cdiscpilot01-protocol.ttl | Protocol-specific activities for the pilot study.  Protocol-specific items are added to the **cdiscpilot01-protocol.ttl** file which is customized for each study.  
+cdiscpilot01-protocol.ttl | Protocol-specific activities for the pilot study.  Protocol-specific items are added to the **cdiscpilot01-protocol.ttl** file which is customized for each study.
 Later development may include the addition of classes like "Protocol-Specified Activity", "Planned Activity", "Scheduled Activity", "Performed Activity", etc.. They are not currently needed for this project and can be derived as owl:Restriction(s) based on the properties of the Activity. For example, a Protocol Specified Activity is any Defined Activity that is associated with a Start Rule; A Planned Activity, is an instance of a Protocol Specified Activity that is associated with a Subject, ....etc. [Note: This items are also of importance to the PhUSE "Protocol as RDF" project.
 cdiscpilot01local.ttl  | Data file containing clinical study results for a subset of patients.
 code.ttl | defined terms 

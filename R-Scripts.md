@@ -26,7 +26,7 @@ The package is now available for use from R.
 
 
 # R Scripts used in the Project
-**NOTE: This list is currently out of date and inaccurate! It will be updated soon!  [TW, 2017-04-05]**
+**NOTE: This list is currently out of date and inaccurate! It will be updated soon. - TW 2017-04-05**
 
 The list of files on this page will not match the repository if changes have not been committed from branch to mainline, or if I've been lazy and not kept the Wiki up to date. Both are highly possible scenarios.
 

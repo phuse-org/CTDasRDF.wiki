@@ -1,3 +1,33 @@
+# RRDF Package
+The project currently uses Egon Willighagen's R package rrdf (https://github.com/egonw/rrdf) for creating and querying RDF. The package is not available from CRAN. You must install it using the instructions provided below. 
+
+## Installation Instructions
+Perform the following commands from RStudio console
+
+`install.packages("rJava") # if not present already`
+
+`install.packages("devtools") # if not present already`
+
+`library(devtools)`
+
+If an error occurs, the following two steps may be needed on some systems:
+
+`library(httr)`
+
+`set_config(config(ssl_verifypeer = 0L))`
+
+Then:
+
+`install_github("egonw/rrdf", subdir="rrdflibs")`
+
+`install_github("egonw/rrdf", subdir="rrdf", build_vignettes = FALSE)`
+
+The package is now available for use from R.
+
+
+# R Scripts used in the Project
+**NOTE: This list is currently out of date and inaccurate! It will be updated soon!  [TW, 2017-04-05]**
+
 The list of files on this page will not match the repository if changes have not been committed from branch to mainline, or if I've been lazy and not kept the Wiki up to date. Both are highly possible scenarios.
 
 ## TTL File Creation

@@ -24,6 +24,9 @@ Then:
 
 The package is now available for use from R.
 
+### Additional Installation Troubleshooting
+* If the installation fails during installation of rJava, try re-installing your Java JRE. 
+* Ensure your Java versions match your OS: `java -version` should be 32-bit for 32 bit OS, 64-bit for 64 bit OS. 
 
 # R Scripts used in the Project
 **NOTE: This list is currently out of date and inaccurate! It will be updated soon. - TW 2017-04-05**

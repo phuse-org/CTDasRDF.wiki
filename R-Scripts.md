@@ -29,7 +29,7 @@ The package is now available for use from R.
 * Ensure your Java versions match your OS: `java -version` should display "32-bit" for 32 bit OS, "64-bit" for 64 bit OS. 
 
 # R Scripts used in the Project
-**NOTE: This list is currently out of date and inaccurate! It will be updated soon. - TW 2017-04-05**
+**Caution: List may be out of date.**
 
 The list of files on this page will not match the repository if changes have not been committed from branch to mainline, or if I've been lazy and not kept the Wiki up to date. Both are highly possible scenarios.
 
@@ -39,8 +39,11 @@ File | Description
 buildRDF-Driver.R | Master program for building the TTL file for the SDTM domains from the CDISCPILOT01 example data. Loads all libraries. Writes out TTL.
 graphMeta.R| Create the RDF Triples for metadata (when triples created, software used, etc.)
 dataImportFnts.R | Data Import Functions called when importing the domains. 
+createFrag.R | Create URI fragments for Dates, Ages and other fields in the DM domain that are shared between various resources.  Eg: A date (DATE_1) may be both a study start date and a product administration date. 
 processDM.R | Create DM domain triples
+processSUPPDM.R | Create triples from the DM supplemental domain
 processVS.R | Create VS domain triples
+
 ## Validation
 File | Description
 -----|-------------

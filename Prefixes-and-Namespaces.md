@@ -4,7 +4,7 @@ Introduction
 
 Prefix | _
 -----|-------------
-cd01p | Desccribe the protocol. Source File: cdiscpilot01-protocol.ttl  
+cd01p | Describes the protocol. Very limited at this time, linking together resources that exist elsewhere such as terminology, meta model, etc.A full description of the protocol is out of scope for this project. Source File: cdiscpilot01-protocol.ttl  
 sdtm  |
 sdtm-terminology  |
 study |

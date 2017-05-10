@@ -1,3 +1,7 @@
+## Coding Conventions
+* CamelCase for classes 
+* CamelCase_(n)  for instances of classes. 
+
 ## Data Types
 ### Dates
 Date values are evaluated during the conversion to RDF. 

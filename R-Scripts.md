@@ -33,7 +33,7 @@ The package is now available for use from R.
 
 [[https://github.com/phuse-org/SDTMasRDF/blob/master/Wiki/Images/CTDasRDFProgramFlow.png|alt=R Script program flow]]
 
-The list of files on this page will not match the repository if changes have not been committed from branch to mainline, or if I've been lazy and not kept the Wiki up to date. Both are highly possible scenarios.
+The list of files on this page will not match the repository if changes have not been committed from branch to mainline, or if I've been lazy and not kept the Wiki up to date. Both scenarios are highly probable.
 
 ## TTL File Creation
 File | Description
@@ -49,14 +49,14 @@ processVS.R | Create VS domain triples
 ## Validation
 File | Description
 -----|-------------
-compareTTL.R | Compare .TTL file created by TW's R script with the one created by AO using TopBraid.
+CompTriples-Shiny.R| R Shiny App to facilitate comparison of .TTL file created by TW's R script with the ontology instances created by AO using TopBraid or Protege.
 
 ## Visualization
 /r/vis
 
 File | Description
 -----|-------------
-TBD | TBD
+Person-MultLevel-VisNetwork-ForceNetwork.R| Triples attached to Person_1 in cdiscpilot01.TTL as a force network graph using visNetwork. Functionality includes: selection by node or group, node selection by mouse click, mouseover of relations.
 
 
 

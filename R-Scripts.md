@@ -29,7 +29,9 @@ The package is now available for use from R.
 * Ensure your Java versions match your OS: `java -version` should display "32-bit" for 32 bit OS, "64-bit" for 64 bit OS. 
 
 # R Scripts used in the Project
-**Caution: List may be out of date.**
+**Caution: List is likely out of date.**
+
+[[https://github.com/phuse-org/SDTMasRDF/blob/master/Wiki/Images/CTDasRDFProgramFlow.png|alt=R Script program flow]]
 
 The list of files on this page will not match the repository if changes have not been committed from branch to mainline, or if I've been lazy and not kept the Wiki up to date. Both are highly possible scenarios.
 

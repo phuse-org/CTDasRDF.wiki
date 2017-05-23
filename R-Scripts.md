@@ -24,9 +24,16 @@ Then:
 
 The package is now available for use from R.
 
-### Additional Installation Troubleshooting
+### Installation Troubleshooting
 * If the installation fails during installation of rJava, try re-installing your Java JRE. 
 * Ensure your Java versions match your OS: `java -version` should display "32-bit" for 32 bit OS, "64-bit" for 64 bit OS. 
+
+#### Additional Notes from J. Ulander for Windows installs:
+The command:
+`install_github("egonw/rrdf", subdir="rrdflibs")`
+May result in an error for `rJava`. A likely cause is the fact that the Java download defaults to the 'bits' of your web browser application, not the Windows OS itself. Eg: On Windows 10 you likely need 64 bit Java but if your browser is 32 bit, you will get the wrong version of Java! To get the correct (in this case, 64-bit) Java version, go here:
+https://www.java.com/en/download/manual.jsp
+and pick the 64-bit version. Both 32-bit and 64 bit Java should be able to co-exist on the same machine if you need both for other applications.
 
 # R Scripts used in the Project
 **Caution: List is likely out of date.**

@@ -45,13 +45,18 @@ The list of files on this page will not match the repository if changes have not
 ## TTL File Creation
 File | Description
 -----|-------------
-buildRDF-Driver.R | Master program for building the TTL file for the SDTM domains from the CDISCPILOT01 example data. Loads all libraries. Writes out TTL.
+buildRDF-Driver.R | Main/Driver program for building the TTL file for the SDTM domains from the CDISCPILOT01 example data. Loads all libraries, sources all .R scripts, writes out TTL.
 graphMeta.R| Create the RDF Triples for metadata (when triples created, software used, etc.)
-dataImportFnts.R | Data Import Functions called when importing the domains. 
-createFrag.R | Create URI fragments for Dates, Ages and other fields in the DM domain that are shared between various resources.  Eg: A date (DATE_1) may be both a study start date and a product administration date. 
-processDM.R | Create DM domain triples
-processSUPPDM.R | Create triples from the DM supplemental domain
-processVS.R | Create VS domain triples
+prefixes.csv | List of namespace prefixes.
+misc_F.R | Miscellaneous functions include readXPT(), addPersonID(), assignDateType()
+createFrag_F.R | Functions that create URI "fragments" used to create URIs when building the triples. Includes functions like createDateDict(), addDateFrag(), createFragOneDomain(). 
+DM_impute.R | Create DM values not in the original source data for testing and development purposes.
+VS_impute.R | Create VS values not in the original source data for testing and development purposes.
+DM_frag.R | Create DM fragment values
+DM_process.R | Create DM triples
+SUPPDM_process.R | Create SUPPDM triples
+VS_frag.R | Create VS fragment values
+VS_process.R | Create VS triples
 
 ## Validation
 File | Description

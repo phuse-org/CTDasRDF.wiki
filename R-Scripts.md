@@ -1,4 +1,4 @@
-## This and other pages are being moved from the Wiki to RMarkdown!  
+## This and other pages are being moved from the Wiki to R Markdown!  
 
 # RRDF Package
 The project currently uses Egon Willighagen's R package rrdf (https://github.com/egonw/rrdf) for creating and querying RDF. The package is not available from CRAN. You must install it using the instructions provided below. 

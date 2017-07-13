@@ -1,5 +1,5 @@
 [[https://github.com/phuse-org/SDTMasRDF/blob/master/Wiki/Images/ProjectLogo.png|alt=SDTMasRDFProjectLogo]]
 
-## Welcome to the "SDTM Data as RDF" Project wiki!
+## "Clinical Trials Data RDF" Project Wiki
 
-Much of the documentation in the wiki will move to R Markdown in the coming weeks. 
+Content originally in this wiki has been moved to the R Markdown file (.rmd and corresponding .html) in the root folder. 
